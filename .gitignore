@@ -27,10 +27,6 @@ bin/
 dist/
 build/
 
-# Application binaries
-server
-*.bin
-
 # Environment variables
 .env
 .env.local
